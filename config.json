@@ -1,9 +1,142 @@
 {
-  "title": "1811 Dictionary of the Vulgar Tounge",
+  "title": "1811 Dictionary of the Vulgar Tongue",
   "authors": [
     "Gove Allen"
   ],
+  "chapterLabel": "Chapter",
   "appSlug": "vulgar",
   "pagesProjectName": "book-vulgar",
-  "cloudflareAccountId": "0bfdb544606ce71a8c67be03fabd48ee"
+  "cloudflareAccountId": "0bfdb544606ce71a8c67be03fabd48ee",
+  "system": "dev",
+  "versions": {
+    "default": {
+      "chapters": [
+        {
+          "id": "preface",
+          "title": "Title Page &amp; Preface",
+          "filename": "1.html"
+        },
+        {
+          "id": "letter-a",
+          "title": "A",
+          "filename": "2.html"
+        },
+        {
+          "id": "letter-b",
+          "title": "B",
+          "filename": "3.html"
+        },
+        {
+          "id": "letter-c",
+          "title": "C",
+          "filename": "4.html"
+        },
+        {
+          "id": "letter-d",
+          "title": "D",
+          "filename": "5.html"
+        },
+        {
+          "id": "letter-e",
+          "title": "E",
+          "filename": "6.html"
+        },
+        {
+          "id": "letter-f",
+          "title": "F",
+          "filename": "7.html"
+        },
+        {
+          "id": "letter-g",
+          "title": "G",
+          "filename": "8.html"
+        },
+        {
+          "id": "letter-h",
+          "title": "H",
+          "filename": "9.html"
+        },
+        {
+          "id": "letter-i-j",
+          "title": "I &amp; J",
+          "filename": "10.html"
+        },
+        {
+          "id": "letter-k",
+          "title": "K",
+          "filename": "11.html"
+        },
+        {
+          "id": "letter-l",
+          "title": "L",
+          "filename": "12.html"
+        },
+        {
+          "id": "letter-m",
+          "title": "M",
+          "filename": "13.html"
+        },
+        {
+          "id": "letter-n",
+          "title": "N",
+          "filename": "14.html"
+        },
+        {
+          "id": "letter-o",
+          "title": "O",
+          "filename": "15.html"
+        },
+        {
+          "id": "letter-p",
+          "title": "P",
+          "filename": "16.html"
+        },
+        {
+          "id": "letter-q",
+          "title": "Q",
+          "filename": "17.html"
+        },
+        {
+          "id": "letter-r",
+          "title": "R",
+          "filename": "18.html"
+        },
+        {
+          "id": "letter-s",
+          "title": "S",
+          "filename": "19.html"
+        },
+        {
+          "id": "letter-t",
+          "title": "T",
+          "filename": "20.html"
+        },
+        {
+          "id": "letter-u-v",
+          "title": "U &amp; V",
+          "filename": "21.html"
+        },
+        {
+          "id": "letter-w",
+          "title": "W",
+          "filename": "22.html"
+        },
+        {
+          "id": "letter-x",
+          "title": "X",
+          "filename": "23.html"
+        },
+        {
+          "id": "letter-y",
+          "title": "Y",
+          "filename": "24.html"
+        },
+        {
+          "id": "letter-z",
+          "title": "Z",
+          "filename": "25.html"
+        }
+      ]
+    }
+  }
 }
